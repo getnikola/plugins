@@ -51,7 +51,10 @@ class GitUpdate(SignalHandler):
         'lang': 'en'}
         """
         source_file = event['source']
-
+        commit_message = self.site.config.get('GIT_COMMIT_MESSAGE', False)
+        self.logger.info(commit_message)
+        if commit_message is False: # Set a default commit message
+            commit_message = "Committed"
         try:  # Get the base path of the repo.
             git_repo = git.Repo(os.getcwd(), search_parent_directories=True) #
         except InvalidGitRepositoryError as e:
@@ -65,7 +68,7 @@ class GitUpdate(SignalHandler):
         index.add('nikola/posts')
         author = Actor(blog_author, blog_email)
         committer =  author #Actor(blog_author, blog_email) # Assumes committer is also blog author
-        index.commit(f"Committed {source_file}", author=author, committer=committer)
+        index.commit(f"{commit_message} {source_file}", author=author, committer=committer)
         self.logger.info(f"Committed {source_file} to git.")
 
 
