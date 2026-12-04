@@ -51,10 +51,8 @@ class GitUpdate(SignalHandler):
         'lang': 'en'}
         """
         source_file = event['source']
-        commit_message = self.site.config.get('GIT_COMMIT_MESSAGE', False)
-        self.logger.info(commit_message)
-        if commit_message is False: # Set a default commit message
-            commit_message = "Committed"
+        commit_message = self.site.config.get('GIT_COMMIT_MESSAGE', "Committed")
+        self.logger.info(f"Commit message: {commit_message}")
         try:  # Get the base path of the repo.
             git_repo = git.Repo(os.getcwd(), search_parent_directories=True) #
         except InvalidGitRepositoryError as e:
