@@ -1,0 +1,12 @@
+[Core]
+Name = git_update
+Module = git_update
+
+[Nikola]
+PluginCategory = SignalHandler
+
+[Documentation]
+Author = Mike Evans <mikee@saxicola.co.uk>
+Version = 0.1
+Website = https://plugins.getnikola.com/
+Description = Updates your site's git repository.
