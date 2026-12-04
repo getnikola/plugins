@@ -77,7 +77,5 @@ class GitUpdate(SignalHandler):
         """ The entry point for SignalHandler plugins """
         self.site = site
         self.logger = get_logger(self.name, STDERR_HANDLER)
-        #ready = signal('deployed')
-        #ready.connect(self.run_hooks)
         compiled = signal('compiled')
         compiled.connect(self.update_git)
