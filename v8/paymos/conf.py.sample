@@ -1,0 +1,23 @@
+# Sample Paymos shortcode display defaults for Nikola v8 conf.py.
+#
+# SECURITY WARNING:
+# NEVER place Paymos API keys (pk_*, rk_*), API secrets (sk_*), or webhook
+# signing secrets (whsec_*) in conf.py, templates, posts, or any static site
+# file. Static site sources and generated HTML are public.
+# Create invoices on your backend against https://api.paymos.io and pass only
+# the resulting Hosted Checkout URL (https://checkout.paymos.io/invoice/{id}
+# or https://pay.paymos.io/i/{id}) into your Nikola shortcodes.
+
+# Button & badge visual theme: "dark" or "light".
+PAYMOS_DEFAULT_THEME = "dark"
+
+# Open Hosted Checkout in a new tab with rel="noopener noreferrer".
+PAYMOS_OPEN_IN_NEW_TAB = True
+
+# Default call-to-action label when the shortcode omits label="...".
+PAYMOS_DEFAULT_LABEL = "Pay with crypto"
+
+# Fail closed (raise ValueError during nikola build) on invalid shortcode
+# arguments. Set to False only if you prefer rendering a safe escaped error
+# placeholder with no href instead of aborting the build.
+PAYMOS_STRICT = True

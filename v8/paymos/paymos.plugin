@@ -1,0 +1,14 @@
+[Core]
+Name = paymos
+Module = paymos
+Tests = test_paymos
+
+[Nikola]
+MinVersion = 8.0.0
+PluginCategory = Shortcode
+
+[Documentation]
+Author = Paymos Labs
+Version = 1.0.0
+Website = https://paymos.io/docs/overview
+Description = Embed strict Hosted Checkout payment buttons and badges for Paymos crypto payments in Nikola v8 posts and pages
