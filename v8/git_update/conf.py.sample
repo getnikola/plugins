@@ -1,0 +1,3 @@
+# Insert this into your site's conf.py and edit the message as required.
+# Custom git commit messsage for git_update plugin
+GIT_COMMIT_MESSAGE = "Committed"
