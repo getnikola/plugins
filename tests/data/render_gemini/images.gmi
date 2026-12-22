@@ -1,0 +1,11 @@
+=> https://example.org/images/alt.png Alt text
+
+=> https://example.org/images/no-alt%20name.png no-alt name.png
+
+=> https://example.org/images/same.png Same target
+
+=> https://example.org/images/different.png Different target
+=> https://example.org/photo-page Different target
+
+Text before and after.
+=> https://example.org/images/inline.png Inline

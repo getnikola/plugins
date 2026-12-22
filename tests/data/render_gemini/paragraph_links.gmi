@@ -1,0 +1,9 @@
+A paragraph with collapsed whitespace, a first link[1] and a second link[2].
+=> https://example.org/one [1] first link
+=> https://example.org/two [2] second link
+
+Numbering continues: third[3].
+=> https://example.org/three [3] third
+
+A link with no text and a script link.
+=> https://example.org/empty empty

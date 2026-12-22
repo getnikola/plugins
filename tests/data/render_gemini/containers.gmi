@@ -1,0 +1,14 @@
+Bare div text with a link[1]
+=> https://example.org/div [1] link
+
+Nested paragraph.
+
+Tail text after the paragraph.
+
+## Section heading
+
+Section body.
+
+Term
+
+Definition

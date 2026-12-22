@@ -1,0 +1,17 @@
+```
+plain preformatted
+    indented   spacing kept
+```
+
+```python
+def main() -> None:
+    print('hello')
+```
+
+```
+ssh host -C
+```
+
+```python
+x = 1
+```

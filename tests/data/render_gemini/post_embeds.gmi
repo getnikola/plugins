@@ -1,0 +1,25 @@
+It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.
+
+However little known the feelings or views of such a man may be on his first entering a neighbourhood, this truth is so well fixed in the minds of the surrounding families, that he is considered the rightful property of some one or other of their daughters. A reading of the first chapter is embedded below, courtesy of the reading society[1].
+=> https://example.org/readings/ [1] the reading society
+
+=> https://example.org/embeds/42/content?start_page=1&view_mode=scroll Embedded content: Pride and Prejudice, Chapter 1
+
+Pride and Prejudice, Chapter 1[2] by the reading society[3]
+=> https://example.org/documents/42/pride-and-prejudice-chapter-1#from_embed [2] Pride and Prejudice, Chapter 1
+=> https://example.org/users/reading-society#from_embed [3] the reading society
+
+Mr. Bennet
+
+“My dear Mr. Bennet,” said his lady to him one day, “have you heard that Netherfield Park is let at last?”
+
+Mr. Bennet replied that he had not.
+
+https://example.org/netherfield[4] Mrs. Bennet
+=> https://example.org/netherfield [4] https://example.org/netherfield
+
+“But it is,” returned she; “for Mrs. Long has just been here, and she told me all about it.”
+
+=> https://example.org/media/chapter-1.mp4 Video
+
+Mr. Bennet made no answer.

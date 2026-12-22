@@ -1,0 +1,8 @@
+* Unordered one
+* Unordered two[1]
+=> https://example.org/two [1] two
+
+* 1. Ordered one
+* 2. Ordered two, loose
+
+* 5. Starts at five

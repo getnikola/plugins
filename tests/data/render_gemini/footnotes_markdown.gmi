@@ -1,0 +1,5 @@
+A claim[^1] and another[^2].
+
+* [^1] The first note.
+* [^2] The second note with a source[1].
+=> https://example.org/source [1] source

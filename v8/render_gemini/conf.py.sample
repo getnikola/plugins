@@ -1,0 +1,36 @@
+# Settings for the render_gemini plugin. Every setting is optional.
+
+# Output directory path that the capsule is written to, separate from OUTPUT_FOLDER so the
+# HTTP site and the Gemini capsule can deploy separately.
+# GEMINI_OUTPUT_FOLDER = 'gemini'
+
+# Capsule base URL, used only in the Atom feed (capsule links are relative).
+# Defaults to SITE_URL with the scheme changed to gemini and the port dropped.
+# GEMINI_SITE_URL = 'gemini://example.org/'
+
+# Copy every file Nikola emits from FILES_FOLDERS and IMAGE_FOLDERS into
+# the capsule at the same path. When False, links to them keep their HTTP URL.
+# GEMINI_COPY_FILES = False
+
+# Gemtext placed before or after the title heading of every document, and
+# gemtext appended to every document. Each takes a string or a {lang: text} dict.
+# GEMINI_HEADER = ''
+# 'before' or 'after' the title heading.
+# GEMINI_HEADER_POSITION = 'before'
+# GEMINI_FOOTER = '=> https://example.org/ This capsule on the web'
+
+# Render PAGES as well as POSTS.
+# GEMINI_INCLUDE_PAGES = True
+
+# Source path globs, in POSTS and PAGES syntax, never rendered as gemtext.
+# GEMINI_EXCLUDE = ['microsite/*.html']
+
+# Maximum number of posts listed on index.gmi; None list all posts.
+# GEMINI_INDEX_LIMIT = None
+
+# Add rendered pages to index.gmi.
+# GEMINI_INDEX_PAGES = True
+
+# Where the pages are listed in index.gmi: 'top', above the posts, or 'bottom', after the
+# archive, tag and feed links.
+# GEMINI_INDEX_PAGES_POSITION = 'top'

@@ -1,0 +1,13 @@
+[Core]
+Name = render_gemini
+Module = render_gemini
+
+[Nikola]
+MinVersion = 8.3.0
+PluginCategory = LateTask
+
+[Documentation]
+Author = Gary Gale
+Version = 1.0.0
+Website = https://plugins.getnikola.com/#render_gemini
+Description = Render posts and pages as gemtext for a Gemini capsule
