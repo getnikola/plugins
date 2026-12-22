@@ -1,0 +1,6 @@
+> First quoted paragraph with a link[1].
+>
+> Second quoted paragraph.
+=> https://example.org/quote [1] link
+
+> Bare quoted text

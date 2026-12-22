@@ -1,0 +1,2 @@
+encoded[1]
+=> https://example.org/a%20path/caf%C3%A9?q=a%20b&r=%41 [1] encoded

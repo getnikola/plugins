@@ -1,0 +1,7 @@
+```Table
+Name        | Value
+------------+------
+Alpha       | 1
+Longer name | 22[1]
+```
+=> https://example.org/value [1] 22

@@ -1,0 +1,18 @@
+Call me Ishmael. Some years ago—never mind how long precisely—having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.
+
+It is a way I have of driving off the spleen and regulating the circulation. To count the chapters of Moby-Dick in a plain text copy, first fetch it:
+
+=> https://example.org/images/moby-dick-title.png Moby-Dick; or, The Whale; title page
+
+Then run the following in a shell, replacing file with the name of the downloaded copy:
+
+```
+grep -c '^CHAPTER' file
+```
+
+The count printed by grep should match the table of contents; the text is available from Project Gutenberg[1].
+=> https://www.gutenberg.org/ebooks/2701 [1] Project Gutenberg
+
+=> https://example.org/images/whale%20frontispiece.png The Whale; frontispiece
+
+Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; then, I account it high time to get to sea as soon as I can.

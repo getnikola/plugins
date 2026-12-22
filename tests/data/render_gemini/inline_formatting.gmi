@@ -1,0 +1,1 @@
+Emphasis, strong, code, span, abbr, deleted and small.

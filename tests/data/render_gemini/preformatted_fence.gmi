@@ -1,0 +1,15 @@
+```markdown
+Some Markdown:
+
+ ```python
+print('hello')
+ ```
+```
+
+```Table
+ ```    | Meaning
+-------+--------
+ ```gmi | Toggle
+```
+
+After.

@@ -1,0 +1,27 @@
+When in the Course of human events, it becomes necessary for one people to dissolve the political bands which have connected them with another, and to assume among the powers of the earth, the separate and equal station to which the Laws of Nature and of Nature's God entitle them, a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation.
+
+The second paragraph opens with ...
+
+> "We hold these truths to be self-evident, that all men are created equal, that they are endowed by their Creator with certain unalienable Rights, that among these are Life, Liberty and the pursuit of Happiness."
+
+... and continues with ...
+
+> "That to secure these rights, Governments are instituted among Men, deriving their just powers from the consent of the governed".
+
+=> https://example.org/images/declaration-engrossed.jpg The Declaration of Independence, engrossed copy
+=> https://example.org/archives/declaration The Declaration of Independence, engrossed copy
+
+The history of the present King of Great Britain is a history of repeated injuries and usurpations. To prove this, let Facts be submitted to a candid world.
+
+* He has refused his Assent to Laws, the most wholesome and necessary for the public good.
+* He has forbidden his Governors to pass Laws of immediate and pressing importance, unless suspended in their operation till his Assent should be obtained; and when so suspended, he has utterly neglected to attend to them.
+* He has called together legislative bodies at places unusual, uncomfortable, and distant from the depository of their public Records, for the sole purpose of fatiguing them into compliance with his measures.
+
+Among the further grievances listed ...
+
+* He has dissolved Representative Houses repeatedly, for opposing with manly firmness his invasions on the rights of the people.
+* He has obstructed the Administration of Justice, by refusing his Assent to Laws for establishing Judiciary powers.
+* The full text is held by the National Archives[1], with a transcription alongside the engrossed copy.
+=> https://example.org/archives/ [1] National Archives
+
+And for the support of this Declaration, with a firm reliance on the protection of divine Providence, we mutually pledge to each other our Lives, our Fortunes and our sacred Honor.

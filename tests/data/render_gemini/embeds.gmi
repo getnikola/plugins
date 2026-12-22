@@ -1,0 +1,6 @@
+=> https://example.org/embed/1 Embedded content: A slide deck
+
+=> https://example.org/embed/2 Embedded content
+
+=> https://example.org/media/clip.mp4 Video
+=> https://example.org/media/track.mp3 Audio: A track

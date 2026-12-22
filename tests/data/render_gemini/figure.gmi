@@ -1,0 +1,3 @@
+=> https://example.org/images/figure.png The caption text
+
+=> https://example.org/images/uncaptioned.png Uncaptioned alt
