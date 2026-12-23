@@ -1,0 +1,3 @@
+PLANDALF_HOST = "admin.plandalf.dev"
+PLANDALF_MODE = "live"
+PLANDALF_LOAD_ON_EVERY_PAGE = False

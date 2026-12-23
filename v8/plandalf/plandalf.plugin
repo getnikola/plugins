@@ -1,0 +1,14 @@
+[Core]
+Name = plandalf
+Module = plandalf
+Tests = test_plandalf
+
+[Nikola]
+MinVersion = 8.3.3
+PluginCategory = ShortcodePlugin
+
+[Documentation]
+Author = Mitchell Flindell
+Version = 1.0.0
+Website = https://github.com/plandalf/nikola-plandalf
+Description = Buy buttons, inline Checkouts and Deadline timers for Nikola
